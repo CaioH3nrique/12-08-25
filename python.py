@@ -22,3 +22,4 @@ print(f"o resto da divisão é {numer1 % numer2}")
 nume1 = int(input('digite um número'))
 nume2  = int(input('digite o segundo número'))
 print(f"a exponenciação desde númro é {nume1 ** nume2}")
+mm
